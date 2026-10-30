@@ -1,0 +1,4581 @@
+{
+    "controllers": [
+        {
+            "active_mode": 1,
+            "colors": [
+                255,
+                255
+            ],
+            "description": "Logitech Wireless Lightspeed Device",
+            "display_name": "",
+            "flags": 0,
+            "leds": [
+                {
+                    "name": "Primary LED"
+                },
+                {
+                    "name": "Logo LED"
+                }
+            ],
+            "location": "HID: /dev/hidraw8 (Receiver) \r\nWireless Index: 255",
+            "modes": [
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 0,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 0,
+                    "name": "Off",
+                    "speed": 0,
+                    "speed_max": 0,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 1,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 32,
+                    "name": "Direct",
+                    "speed": 0,
+                    "speed_max": 0,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 100,
+                    "brightness_max": 100,
+                    "brightness_min": 1,
+                    "color_mode": 1,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 48,
+                    "name": "Static",
+                    "speed": 0,
+                    "speed_max": 0,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 100,
+                    "brightness_max": 100,
+                    "brightness_min": 1,
+                    "color_mode": 0,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 17,
+                    "name": "Spectrum Cycle",
+                    "speed": 50,
+                    "speed_max": 10,
+                    "speed_min": 200
+                },
+                {
+                    "brightness": 100,
+                    "brightness_max": 100,
+                    "brightness_min": 1,
+                    "color_mode": 1,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 49,
+                    "name": "Breathing",
+                    "speed": 50,
+                    "speed_max": 10,
+                    "speed_min": 200
+                }
+            ],
+            "name": "G Pro Wireless Gaming Mouse",
+            "serial": "",
+            "type": 6,
+            "vendor": "Logitech",
+            "version": "",
+            "zones": [
+                {
+                    "display_name": "",
+                    "flags": 4096,
+                    "leds_count": 1,
+                    "leds_max": 1,
+                    "leds_min": 1,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "Primary Zone",
+                    "type": 0
+                },
+                {
+                    "display_name": "",
+                    "flags": 4096,
+                    "leds_count": 1,
+                    "leds_max": 1,
+                    "leds_min": 1,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "Logo Zone",
+                    "type": 0
+                }
+            ]
+        },
+        {
+            "active_mode": 0,
+            "colors": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "description": "IT5701-GIGABYTE V4.0.26.2",
+            "display_name": "",
+            "flags": 0,
+            "leds": [
+                {
+                    "name": "Name for LED Strip 1 LED 0"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 1"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 2"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 3"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 4"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 5"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 6"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 7"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 8"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 9"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 10"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 11"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 12"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 13"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 14"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 15"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 16"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 17"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 18"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 19"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 20"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 21"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 22"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 23"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 24"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 25"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 26"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 27"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 28"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 29"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 30"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 31"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 32"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 33"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 34"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 35"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 36"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 37"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 38"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 39"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 40"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 41"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 42"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 43"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 44"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 45"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 46"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 47"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 48"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 49"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 50"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 51"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 52"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 53"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 54"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 55"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 56"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 57"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 58"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 59"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 60"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 61"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 62"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 63"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 64"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 65"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 66"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 67"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 68"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 69"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 70"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 71"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 72"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 73"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 74"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 75"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 76"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 77"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 78"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 79"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 80"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 81"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 82"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 83"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 84"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 85"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 86"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 87"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 88"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 89"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 90"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 91"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 92"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 93"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 94"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 95"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 96"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 97"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 98"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 99"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 100"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 101"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 102"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 103"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 104"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 105"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 106"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 107"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 108"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 109"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 110"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 111"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 112"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 113"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 114"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 115"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 116"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 117"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 118"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 119"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 120"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 121"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 122"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 123"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 124"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 125"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 126"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 127"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 128"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 129"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 130"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 131"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 132"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 133"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 134"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 135"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 136"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 137"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 138"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 139"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 140"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 141"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 142"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 143"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 144"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 145"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 146"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 147"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 148"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 149"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 150"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 151"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 152"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 153"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 154"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 155"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 156"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 157"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 158"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 159"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 160"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 161"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 162"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 163"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 164"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 165"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 166"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 167"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 168"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 169"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 170"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 171"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 172"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 173"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 174"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 175"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 176"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 177"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 178"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 179"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 180"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 181"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 182"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 183"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 184"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 185"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 186"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 187"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 188"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 189"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 190"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 191"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 192"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 193"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 194"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 195"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 196"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 197"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 198"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 199"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 200"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 201"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 202"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 203"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 204"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 205"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 206"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 207"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 208"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 209"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 210"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 211"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 212"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 213"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 214"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 215"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 216"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 217"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 218"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 219"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 220"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 221"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 222"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 223"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 224"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 225"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 226"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 227"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 228"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 229"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 230"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 231"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 232"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 233"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 234"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 235"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 236"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 237"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 238"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 239"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 240"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 241"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 242"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 243"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 244"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 245"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 246"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 247"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 248"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 249"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 250"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 251"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 252"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 253"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 254"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 255"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 256"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 257"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 258"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 259"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 260"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 261"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 262"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 263"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 264"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 265"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 266"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 267"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 268"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 269"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 270"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 271"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 272"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 273"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 274"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 275"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 276"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 277"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 278"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 279"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 280"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 281"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 282"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 283"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 284"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 285"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 286"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 287"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 288"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 289"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 290"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 291"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 292"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 293"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 294"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 295"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 296"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 297"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 298"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 299"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 300"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 301"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 302"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 303"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 304"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 305"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 306"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 307"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 308"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 309"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 310"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 311"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 312"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 313"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 314"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 315"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 316"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 317"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 318"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 319"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 320"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 321"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 322"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 323"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 324"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 325"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 326"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 327"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 328"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 329"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 330"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 331"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 332"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 333"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 334"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 335"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 336"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 337"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 338"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 339"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 340"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 341"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 342"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 343"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 344"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 345"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 346"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 347"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 348"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 349"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 350"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 351"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 352"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 353"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 354"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 355"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 356"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 357"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 358"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 359"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 360"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 361"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 362"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 363"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 364"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 365"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 366"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 367"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 368"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 369"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 370"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 371"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 372"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 373"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 374"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 375"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 376"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 377"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 378"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 379"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 380"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 381"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 382"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 383"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 384"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 385"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 386"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 387"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 388"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 389"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 390"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 391"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 392"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 393"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 394"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 395"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 396"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 397"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 398"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 399"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 400"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 401"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 402"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 403"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 404"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 405"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 406"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 407"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 408"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 409"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 410"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 411"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 412"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 413"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 414"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 415"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 416"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 417"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 418"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 419"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 420"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 421"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 422"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 423"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 424"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 425"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 426"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 427"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 428"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 429"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 430"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 431"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 432"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 433"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 434"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 435"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 436"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 437"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 438"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 439"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 440"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 441"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 442"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 443"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 444"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 445"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 446"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 447"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 448"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 449"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 450"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 451"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 452"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 453"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 454"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 455"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 456"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 457"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 458"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 459"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 460"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 461"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 462"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 463"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 464"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 465"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 466"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 467"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 468"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 469"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 470"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 471"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 472"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 473"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 474"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 475"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 476"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 477"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 478"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 479"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 480"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 481"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 482"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 483"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 484"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 485"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 486"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 487"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 488"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 489"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 490"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 491"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 492"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 493"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 494"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 495"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 496"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 497"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 498"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 499"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 500"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 501"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 502"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 503"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 504"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 505"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 506"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 507"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 508"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 509"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 510"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 511"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 512"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 513"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 514"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 515"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 516"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 517"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 518"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 519"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 520"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 521"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 522"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 523"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 524"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 525"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 526"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 527"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 528"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 529"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 530"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 531"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 532"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 533"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 534"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 535"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 536"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 537"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 538"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 539"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 540"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 541"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 542"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 543"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 544"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 545"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 546"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 547"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 548"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 549"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 550"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 551"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 552"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 553"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 554"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 555"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 556"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 557"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 558"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 559"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 560"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 561"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 562"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 563"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 564"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 565"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 566"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 567"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 568"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 569"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 570"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 571"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 572"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 573"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 574"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 575"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 576"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 577"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 578"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 579"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 580"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 581"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 582"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 583"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 584"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 585"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 586"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 587"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 588"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 589"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 590"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 591"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 592"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 593"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 594"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 595"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 596"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 597"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 598"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 599"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 600"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 601"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 602"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 603"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 604"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 605"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 606"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 607"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 608"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 609"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 610"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 611"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 612"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 613"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 614"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 615"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 616"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 617"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 618"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 619"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 620"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 621"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 622"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 623"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 624"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 625"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 626"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 627"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 628"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 629"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 630"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 631"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 632"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 633"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 634"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 635"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 636"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 637"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 638"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 639"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 640"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 641"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 642"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 643"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 644"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 645"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 646"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 647"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 648"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 649"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 650"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 651"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 652"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 653"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 654"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 655"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 656"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 657"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 658"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 659"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 660"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 661"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 662"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 663"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 664"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 665"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 666"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 667"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 668"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 669"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 670"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 671"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 672"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 673"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 674"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 675"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 676"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 677"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 678"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 679"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 680"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 681"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 682"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 683"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 684"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 685"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 686"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 687"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 688"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 689"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 690"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 691"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 692"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 693"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 694"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 695"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 696"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 697"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 698"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 699"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 700"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 701"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 702"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 703"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 704"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 705"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 706"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 707"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 708"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 709"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 710"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 711"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 712"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 713"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 714"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 715"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 716"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 717"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 718"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 719"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 720"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 721"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 722"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 723"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 724"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 725"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 726"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 727"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 728"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 729"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 730"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 731"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 732"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 733"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 734"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 735"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 736"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 737"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 738"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 739"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 740"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 741"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 742"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 743"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 744"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 745"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 746"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 747"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 748"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 749"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 750"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 751"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 752"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 753"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 754"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 755"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 756"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 757"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 758"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 759"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 760"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 761"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 762"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 763"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 764"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 765"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 766"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 767"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 768"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 769"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 770"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 771"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 772"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 773"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 774"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 775"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 776"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 777"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 778"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 779"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 780"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 781"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 782"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 783"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 784"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 785"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 786"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 787"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 788"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 789"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 790"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 791"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 792"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 793"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 794"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 795"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 796"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 797"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 798"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 799"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 800"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 801"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 802"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 803"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 804"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 805"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 806"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 807"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 808"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 809"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 810"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 811"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 812"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 813"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 814"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 815"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 816"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 817"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 818"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 819"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 820"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 821"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 822"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 823"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 824"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 825"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 826"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 827"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 828"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 829"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 830"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 831"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 832"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 833"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 834"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 835"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 836"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 837"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 838"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 839"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 840"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 841"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 842"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 843"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 844"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 845"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 846"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 847"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 848"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 849"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 850"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 851"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 852"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 853"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 854"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 855"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 856"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 857"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 858"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 859"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 860"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 861"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 862"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 863"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 864"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 865"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 866"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 867"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 868"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 869"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 870"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 871"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 872"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 873"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 874"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 875"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 876"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 877"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 878"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 879"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 880"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 881"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 882"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 883"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 884"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 885"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 886"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 887"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 888"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 889"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 890"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 891"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 892"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 893"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 894"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 895"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 896"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 897"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 898"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 899"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 900"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 901"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 902"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 903"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 904"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 905"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 906"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 907"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 908"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 909"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 910"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 911"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 912"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 913"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 914"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 915"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 916"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 917"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 918"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 919"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 920"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 921"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 922"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 923"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 924"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 925"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 926"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 927"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 928"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 929"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 930"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 931"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 932"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 933"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 934"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 935"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 936"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 937"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 938"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 939"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 940"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 941"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 942"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 943"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 944"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 945"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 946"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 947"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 948"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 949"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 950"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 951"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 952"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 953"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 954"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 955"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 956"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 957"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 958"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 959"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 960"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 961"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 962"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 963"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 964"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 965"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 966"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 967"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 968"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 969"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 970"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 971"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 972"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 973"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 974"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 975"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 976"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 977"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 978"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 979"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 980"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 981"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 982"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 983"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 984"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 985"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 986"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 987"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 988"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 989"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 990"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 991"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 992"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 993"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 994"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 995"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 996"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 997"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 998"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 999"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 1000"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 1001"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 1002"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 1003"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 1004"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 1005"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 1006"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 1007"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 1008"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 1009"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 1010"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 1011"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 1012"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 1013"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 1014"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 1015"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 1016"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 1017"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 1018"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 1019"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 1020"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 1021"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 1022"
+                },
+                {
+                    "name": "Name for LED Strip 1 LED 1023"
+                },
+                {
+                    "name": "Name for LED Strip 2 LED 0"
+                },
+                {
+                    "name": "Name for LED Strip 2 LED 1"
+                },
+                {
+                    "name": "Name for LED Strip 2 LED 2"
+                },
+                {
+                    "name": "Name for LED Strip 2 LED 3"
+                },
+                {
+                    "name": "Name for LED Strip 2 LED 4"
+                },
+                {
+                    "name": "Name for LED Strip 2 LED 5"
+                },
+                {
+                    "name": "Name for LED Strip 2 LED 6"
+                },
+                {
+                    "name": "Name for LED Strip 2 LED 7"
+                },
+                {
+                    "name": "Name for LED Strip 2 LED 8"
+                },
+                {
+                    "name": "Name for LED Strip 2 LED 9"
+                },
+                {
+                    "name": "Name for LED Strip 2 LED 10"
+                },
+                {
+                    "name": "Name for LED Strip 2 LED 11"
+                },
+                {
+                    "name": "Name for LED Strip 2 LED 12"
+                },
+                {
+                    "name": "Name for LED Strip 2 LED 13"
+                },
+                {
+                    "name": "Name for LED Strip 2 LED 14"
+                },
+                {
+                    "name": "Name for LED Strip 2 LED 15"
+                },
+                {
+                    "name": "Name for LED Strip 2 LED 16"
+                },
+                {
+                    "name": "Name for LED Strip 2 LED 17"
+                },
+                {
+                    "name": "Name for LED Strip 2 LED 18"
+                },
+                {
+                    "name": "Name for LED Strip 2 LED 19"
+                },
+                {
+                    "name": "Name for LED Strip 2 LED 20"
+                },
+                {
+                    "name": "Name for LED Strip 2 LED 21"
+                },
+                {
+                    "name": "Name for LED Strip 2 LED 22"
+                },
+                {
+                    "name": "Name for LED Strip 2 LED 23"
+                },
+                {
+                    "name": "Name for LED Strip 2 LED 24"
+                },
+                {
+                    "name": "Name for LED Strip 2 LED 25"
+                },
+                {
+                    "name": "Name for LED Strip 2 LED 26"
+                },
+                {
+                    "name": "Name for LED Strip 2 LED 27"
+                },
+                {
+                    "name": "Name for LED Strip 2 LED 28"
+                },
+                {
+                    "name": "Name for LED Strip 2 LED 29"
+                },
+                {
+                    "name": "Name for LED Strip 2 LED 30"
+                },
+                {
+                    "name": "Name for LED Strip 2 LED 31"
+                },
+                {
+                    "name": "Name for LED Strip 2 LED 32"
+                },
+                {
+                    "name": "Name for LED Strip 2 LED 33"
+                },
+                {
+                    "name": "Name for LED Strip 2 LED 34"
+                },
+                {
+                    "name": "Name for LED Strip 2 LED 35"
+                },
+                {
+                    "name": "Name for Led 1"
+                },
+                {
+                    "name": "Name for Led 2"
+                },
+                {
+                    "name": "Name for Led 3"
+                },
+                {
+                    "name": "Name for Led 4"
+                },
+                {
+                    "name": "Name for Led 5"
+                },
+                {
+                    "name": "Name for Led 6"
+                },
+                {
+                    "name": "Name for Led 7"
+                },
+                {
+                    "name": "Name for Led 8"
+                }
+            ],
+            "location": "HID: /dev/hidraw1",
+            "modes": [
+                {
+                    "brightness": 1,
+                    "brightness_max": 100,
+                    "brightness_min": 0,
+                    "color_mode": 1,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 48,
+                    "name": "Direct",
+                    "speed": 0,
+                    "speed_max": 0,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 23,
+                    "brightness_max": 100,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        1206273
+                    ],
+                    "colors_max": 1,
+                    "colors_min": 1,
+                    "direction": 0,
+                    "flags": 80,
+                    "name": "Static",
+                    "speed": 0,
+                    "speed_max": 0,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 100,
+                    "brightness_max": 100,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        255
+                    ],
+                    "colors_max": 1,
+                    "colors_min": 1,
+                    "direction": 0,
+                    "flags": 209,
+                    "name": "Breathing",
+                    "speed": 0,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 100,
+                    "brightness_max": 100,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        0
+                    ],
+                    "colors_max": 1,
+                    "colors_min": 1,
+                    "direction": 0,
+                    "flags": 209,
+                    "name": "Blinking",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 100,
+                    "brightness_max": 100,
+                    "brightness_min": 0,
+                    "color_mode": 0,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 17,
+                    "name": "Color Cycle",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 100,
+                    "brightness_max": 100,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        0
+                    ],
+                    "colors_max": 1,
+                    "colors_min": 1,
+                    "direction": 0,
+                    "flags": 209,
+                    "name": "Flashing",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                }
+            ],
+            "name": "B650 AORUS ELITE AX",
+            "serial": "0x57010100",
+            "type": 0,
+            "vendor": "Gigabyte",
+            "version": "0x021A0004",
+            "zones": [
+                {
+                    "display_name": "",
+                    "flags": 4098,
+                    "leds_count": 1024,
+                    "leds_max": 1024,
+                    "leds_min": 0,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "D_LED1 Bottom",
+                    "type": 1
+                },
+                {
+                    "display_name": "",
+                    "flags": 4098,
+                    "leds_count": 36,
+                    "leds_max": 1024,
+                    "leds_min": 0,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "D_LED2 Top",
+                    "segments": [
+                        {
+                            "flags": 0,
+                            "leds_count": 18,
+                            "matrix_map": {
+                                "height": 0,
+                                "width": 0
+                            },
+                            "name": "Segment 2",
+                            "start_idx": 0,
+                            "type": 1
+                        },
+                        {
+                            "flags": 0,
+                            "leds_count": 18,
+                            "matrix_map": {
+                                "height": 0,
+                                "width": 0
+                            },
+                            "name": "Segment 3",
+                            "start_idx": 18,
+                            "type": 1
+                        }
+                    ],
+                    "type": 1
+                },
+                {
+                    "display_name": "",
+                    "flags": 4096,
+                    "leds_count": 8,
+                    "leds_max": 8,
+                    "leds_min": 8,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "Motherboard",
+                    "type": 0
+                }
+            ]
+        }
+    ],
+    "profile_name": "black",
+    "profile_version": 6
+}

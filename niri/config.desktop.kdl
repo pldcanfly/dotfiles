@@ -85,7 +85,7 @@ binds {
     MOD+T                               hotkey-overlay-title="Open Terminal: alacritty" { spawn-sh "alacritty"; }
     MOD+B                               hotkey-overlay-title="Open Browser: zen" { spawn-sh "flatpak run app.zen_browser.zen"; }
     MOD+ALT+B                               hotkey-overlay-title="Open Browser: zen private window" { spawn-sh "flatpak run app.zen_browser.zen --private-window"; }
-    MOD+E                               hotkey-overlay-title="Open Files: Nautilus" { spawn-sh "nautilus"; }
+    MOD+E                               hotkey-overlay-title="Open Files: Thunar" { spawn-sh "thunar"; }
     // MOD+E                               hotkey-overlay-title="Open Files: Yazi" { spawn-sh "alacritty -e yazi"; }
     MOD+ALT+L                           hotkey-overlay-title="Lock Screen: swaylock" { spawn-sh "swaylock"; }
     MOD+D                               hotkey-overlay-title="Open App Launcher: rofi" { spawn-sh "noctalia msg panel-toggle launcher"; }
@@ -608,3 +608,9 @@ window-rule {
 }
 
 include "noctalia.kdl"
+
+window-rule {
+    // Krita file dialogs (Save As / Export / Open / Import) float
+    match app-id=r#"^org\.kde\.krita$"# title=#"— Krita$#
+    open-floating true
+}
