@@ -1,5 +1,5 @@
 {
-  "all": ["nvim", "zsh", "tmux", "alacritty", "fontconfig"],
-  "desktop": ["niri", "openrgb"],
-  "work": ["niri", "wezterm"]
+  "all": ["nvim", "zsh", "tmux", "alacritty", "wezterm", "fontconfig"],
+  "desktop": ["openrgb", "hyprland"],
+  "work": ["niri"]
 }
