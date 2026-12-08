@@ -109,7 +109,9 @@ return {
        workspace = {
          checkThirdParty = false,
          library = {
-           vim.env.VIMRUNTIME
+           vim.env.VIMRUNTIME,
+           -- Types for `require("wezterm")` (plugins/wezterm-types.lua)
+           vim.fn.stdpath('data') .. '/lazy/wezterm-types/lua',
            -- Depending on the usage, you might want to add additional paths
            -- here.
            -- '${3rd}/luv/library'

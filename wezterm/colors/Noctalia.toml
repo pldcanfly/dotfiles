@@ -1,0 +1,84 @@
+[colors]
+ansi = [
+    "#202020",
+    "#e67e80",
+    "#a7c080",
+    "#dbbc7f",
+    "#7fbbb3",
+    "#d699b6",
+    "#83c092",
+    "#d3c6aa",
+]
+background = "#161616"
+brights = [
+    "#414b50",
+    "#e69875",
+    "#a7c080",
+    "#dbbc7f",
+    "#7fbbb3",
+    "#d699b6",
+    "#83c092",
+    "#d3c6aa",
+]
+compose_cursor = "#d3c6aa"
+cursor_bg = "#d3c6aa"
+cursor_border = "#d3c6aa"
+cursor_fg = "#161616"
+foreground = "#d3c6aa"
+scrollbar_thumb = "#4c3743"
+selection_bg = "#4c3743"
+selection_fg = "#d3c6aa"
+split = "#414b50"
+visual_bell = "#202020"
+
+[colors.indexed]
+16 = "#dbbc7f"
+17 = "#d3c6aa"
+
+[colors.tab_bar]
+background = "#161616"
+inactive_tab_edge = "#4c3743"
+
+[colors.tab_bar.active_tab]
+bg_color = "#a7c080"
+fg_color = "#161616"
+intensity = "Normal"
+italic = false
+strikethrough = false
+underline = "None"
+
+[colors.tab_bar.inactive_tab]
+bg_color = "#161616"
+fg_color = "#d3c6aa"
+intensity = "Normal"
+italic = false
+strikethrough = false
+underline = "None"
+
+[colors.tab_bar.inactive_tab_hover]
+bg_color = "#161616"
+fg_color = "#d3c6aa"
+intensity = "Normal"
+italic = false
+strikethrough = false
+underline = "None"
+
+[colors.tab_bar.new_tab]
+bg_color = "#4c3743"
+fg_color = "#d3c6aa"
+intensity = "Normal"
+italic = false
+strikethrough = false
+underline = "None"
+
+[colors.tab_bar.new_tab_hover]
+bg_color = "#414b50"
+fg_color = "#d3c6aa"
+intensity = "Normal"
+italic = false
+strikethrough = false
+underline = "None"
+
+[metadata]
+author = "Noctalia"
+name = "Noctalia"

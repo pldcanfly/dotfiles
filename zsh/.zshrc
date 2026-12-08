@@ -2,10 +2,6 @@
 # You may need to manually set your language environment
 export LANG=en_US.UTF-8
 
-
-# Autocorrect
-setopt CORRECT 
-
 ## PLUGINS
 # Set the directory we want to store zinit and plugins
 ZINIT_HOME="${XDG_DATA_HOME:-${HOME}/.local/share}/zinit/zinit.git"
@@ -45,6 +41,10 @@ zi for \
     wait \
     zsh-users/zsh-completions
 
+# zoxide (loaded after compinit via turbo mode, since it needs compdef)
+zi ice wait lucid atload'eval "$(zoxide init zsh)"'
+zi light zdharma-continuum/null
+
 ## PLUGINS END
 
 # Preferred editor for local and remote sessions
@@ -62,6 +62,7 @@ alias lg="lazygit"
 
 # Shell integrations
 eval "$(fzf --zsh)"
+
 
 # No vim-bindings.. thanks
 bindkey -e

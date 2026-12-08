@@ -13,11 +13,19 @@ hotkey-overlay {
 
 // niri msg outputs
 output "DP-1" {
-    mode "5120x1440@120"
+    mode "3440x1440@174.962"
     transform "normal" 
     focus-at-startup
     scale 1
     position x=0 y=0
+}
+
+output "HDMI-A-1" {
+    mode "2560x1440@75.001"
+    transform "normal" 
+    focus-at-startup
+    scale 1
+    position x=-2560 y=0
 }
 
 input {
@@ -130,6 +138,8 @@ binds {
     Mod+Ctrl+J     { move-window-down; }
     Mod+Ctrl+K     { move-window-up; }
     Mod+Ctrl+L     { move-column-right; }
+    Mod+Alt+Ctrl+P { set-dynamic-cast-window; }
+    Mod+Alt+Ctrl+O { set-dynamic-cast-monitor; }
 
 
     Mod+Home { focus-column-first; }
@@ -590,7 +600,7 @@ window-rule {
 	match app-id="Alacritty"
 	match app-id="steam" title="^Steam$"
 	match app-id="discord"
-	default-column-width { proportion 0.33333; }
+	default-column-width { proportion 0.5; }
 }
 
 window-rule {
@@ -609,8 +619,8 @@ window-rule {
 
 include "noctalia.kdl"
 
-window-rule {
-    // Krita file dialogs (Save As / Export / Open / Import) float
-    match app-id=r#"^org\.kde\.krita$"# title=#"— Krita$#
-    open-floating true
-}
+// window-rule {
+//     // Krita file dialogs (Save As / Export / Open / Import) float
+//     match app-id=r#"^org\.kde\.krita$"# title=#"— Krita$#
+//     open-floating true
+// }
