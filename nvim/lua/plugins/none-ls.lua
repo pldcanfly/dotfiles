@@ -46,7 +46,19 @@ return {
 					null_ls.builtins.formatting.gofmt,
 					null_ls.builtins.formatting.goimports,
 					null_ls.builtins.formatting.terraform_fmt,
-					null_ls.builtins.formatting.shfmt,
+					null_ls.builtins.formatting.shfmt.with({
+						-- shfmt defaults to tabs (-i 0) and ignores nvim's options, so
+						-- pass the buffer's indent settings along. These already reflect
+						-- any .editorconfig, which shfmt stops reading once -i is given.
+						extra_args = function(params)
+							if not vim.bo[params.bufnr].expandtab then
+								return { "-i", "0" }
+							end
+							-- shiftwidth() resolves shiftwidth=0 to tabstop for the current buffer
+							local width = vim.api.nvim_buf_call(params.bufnr, vim.fn.shiftwidth)
+							return { "-i", tostring(width) }
+						end,
+					}),
 					null_ls.builtins.formatting.just,
 					null_ls.builtins.diagnostics.kube_linter.with({
 						-- kube-linter lints $ROOT from disk, so unsaved edits are invisible

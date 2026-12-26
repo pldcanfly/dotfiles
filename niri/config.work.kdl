@@ -12,53 +12,37 @@ hotkey-overlay {
 }
 
 // niri msg outputs
-output "DP-3" {
-    // Uncomment this line to disable this output.
-    // off
-
-    // Resolution and, optionally, refresh rate of the output.
-    // The format is "<width>x<height>" or "<width>x<height>@<refresh rate>".
-    // If the refresh rate is omitted, niri will pick the highest refresh rate
-    // for the resolution.
-    // If the mode is omitted altogether or is invalid, niri will pick one automatically.
-    // Run `niri msg outputs` while inside a niri instance to list all outputs and their modes.
-    mode "5120x1400@120"
-
-    // You can use integer or fractional scale, for example use 1.5 for 150% scale.
-    scale 1
-
-    // Transform allows to rotate the output counter-clockwise, valid values are:
-    // normal, 90, 180, 270, flipped, flipped-90, flipped-180 and flipped-270.
-    transform "normal"
-
-    // Position of the output in the global coordinate space.
-    // This affects directional monitor actions like "focus-monitor-left", and cursor movement.
-    // The cursor can only move between directly adjacent outputs.
-    // Output scale and rotation has to be taken into account for positioning:
-    // outputs are sized in logical, or scaled, pixels.
-    // For example, a 3840×2160 output with scale 2.0 will have a logical size of 1920×1080,
-    // so to put another output directly adjacent to it on the right, set its x to 1920.
-    // If the position is unset or results in an overlap, the output is instead placed
-    // automatically.
-    position x=1920 y=0
+// Middle Home
+output "Microstep MAG 341C OLED Unknown" {
+    mode "3440x1440@99.985"
+    position x=-3440 y=-360
 }
 
-// Middle
-output "DP-5" {
+// Middle Work
+output "setup monitor from work" {
     mode "1920x1080@60"
     transform "normal" 
     scale 1
     position x=-1920 y=0
 }
 
-// Left
-output "DP-6" {
-    mode "1920x1080@60"
+// Left Home
+output "Philips Consumer Electronics Company 27E2N1500L UK02627034491" {
+    mode "2560x1440@60"
+    transform "normal" 
+    scale 1
+    position x=-6000 y=-360
+}
+
+// Left Work
+output "setup monitor from work" {
+    mode "1920x1080@75.001"
     transform "normal" 
     scale 1
     position x=-3840 y=0
 }
 
+// Laptop
 output "eDP-1" {
     mode "1920x1080@60"
     transform "normal" 
@@ -367,7 +351,7 @@ binds {
     // Mod+Space       { switch-layout "next"; }
     // Mod+Shift+Space { switch-layout "prev"; }
 
-    Print { screenshot; }
+    Mod+S { screenshot; }
     Ctrl+Print { screenshot-screen; }
     Alt+Print { screenshot-window; }
 
@@ -603,13 +587,33 @@ window-rule {
     open-floating true
 }
 
+// Zoom's annotation toolbar pops up when hovering a shared screen. Tiled and
+// focused it steals the pointer (warp-mouse-to-focus) and flickers in a loop.
+window-rule {
+    match app-id="^zoom$" title="^annotate_toolbar$"
+
+    open-floating true
+    open-focused false
+    default-floating-position x=0 y=16 relative-to="top"
+
+    // The window is a video-sized transparent canvas with a small button in
+    // the middle; xwayland-satellite ignores its X11 shape, so the whole
+    // rectangle swallows clicks. Shrink it and don't paint behind it.
+    max-width 400
+    max-height 400
+    draw-border-with-background false
+    focus-ring { off; }
+    border { off; }
+    shadow { off; }
+}
+
 window-rule {
 	// Windows that should only open as a third of the screen
 	match app-id="Alacritty"
 	match app-id="steam"
 	match app-id="discord"
 
-	default-column-width { proportion 0.33333; }
+	default-column-width { proportion 0.5; }
 }
 
 window-rule {
