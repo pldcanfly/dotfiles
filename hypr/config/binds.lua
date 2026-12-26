@@ -70,7 +70,7 @@ hl.bind(mainMod .. " + Tab", hl.dsp.exec_cmd(noctCall .. "window-switcher"))
 hl.bind(mainMod .. " + CONTROL + K", hl.dsp.window.move({ direction = "u" }))
 hl.bind(mainMod .. " + CONTROL + L", hl.dsp.window.move({ direction = "r" }))
 hl.bind(mainMod .. " + CONTROL + H", hl.dsp.window.move({ direction = "l" }))
-hl.bind(mainMod .. " + CONTROL + j", hl.dsp.window.move({ direction = "d" }))
+hl.bind(mainMod .. " + CONTROL + J", hl.dsp.window.move({ direction = "d" }))
 hl.bind(mainMod .. " + SHIFT + " .. digitCode(1), hl.dsp.window.move({ monitor = MONITOR1 }))
 hl.bind(mainMod .. " + SHIFT + " .. digitCode(2), hl.dsp.window.move({ monitor = MONITOR2 }))
 hl.bind(mainMod .. " + SHIFT + mouse_up", hl.dsp.window.move({ monitor = "-1" }))
@@ -81,14 +81,7 @@ hl.bind(mainMod .. " + CONTROL + SHIFT + mouse_up", hl.dsp.window.move({ workspa
 hl.bind(mainMod .. " + CONTROL + SHIFT + mouse_down", hl.dsp.window.move({ workspace = "m+1" }))
 for i = 1, NUM_WPM do
 	local key = i % 10
-	hl.bind(mainMod .. " + CONTROL + " .. digitCode(key), hl.dsp.window.move({ workspace = "m~" .. i }))
-end
-for i = 1, NUM_WPM do
-	local key = i % 10
-	hl.bind(
-		mainMod .. " + SHIFT + ALT + " .. digitCode(key),
-		hl.dsp.window.move({ workspace = "m~" .. i, follow = false })
-	)
+	hl.bind(mainMod .. " + CONTROL + " .. digitCode(key), hl.dsp.window.move({ workspace = i }))
 end
 
 -- Move & Resize with mouse
@@ -234,3 +227,11 @@ hl.bind(mainMod .. " + CONTROL + mouse_down", hl.dsp.focus({ workspace = "m+1" }
 -- Special workspace (scratchpad)
 hl.bind(mainMod .. " + CONTROL + P", hl.dsp.window.move({ workspace = "special" }))
 hl.bind(mainMod .. " + P", hl.dsp.workspace.toggle_special())
+
+-- Gaming WS
+hl.bind(mainMod .. " + G", hl.dsp.focus({ workspace = "Gaming" }))
+hl.bind(mainMod .. " + CONTROL + G", hl.dsp.window.move({ workspace = "Gaming" }))
+
+-- YT WS
+hl.bind(mainMod .. " + Y", hl.dsp.focus({ workspace = "Youtube" }))
+hl.bind(mainMod .. " + CONTROL + Y", hl.dsp.window.move({ workspace = "Youtube" }))

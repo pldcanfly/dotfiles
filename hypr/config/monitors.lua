@@ -11,6 +11,7 @@ hl.monitor({
 	output = MONITOR1,
 	mode = "3440x1440@174.96",
 	position = "0x0",
+	bitdepth = 10,
 	scale = "1",
 	supports_hdr = true,
 	-- vrr = 1,

@@ -7,22 +7,23 @@ hl.window_rule({ match = { float = true }, persistent_size = true })
 hl.window_rule({
 	match = { title = "^([Pp]icture[-\\s]?[Ii]n[-\\s]?[Pp]icture)(.*)$" },
 	float = true,
-	keep_aspect_ratio = true,
+	-- keep_aspect_ratio = true,
 	size = { "max(monitor_w, monitor_h)*0.25", "min(monitor_w, monitor_h)*0.25" },
 	pin = true,
 })
 
 -- Gaming
-local gamingApps = "^(steam_app.*|gamescope)$"
-local gamingWorkspace = "3"
+local gamingApps = "^(steam_app.*|gamescope|ffxiv_dx11\\.exe)$"
+local gamingWorkspace = "Gaming"
 
 hl.window_rule({ match = { content = "game" }, workspace = gamingWorkspace })
 hl.window_rule({
 	match = { xdg_tag = "^(.*game.*)$" },
 	workspace = gamingWorkspace,
-	-- fullscreen_state = 2,
+	fullscreen_state = 2,
 	content = "game",
 	sync_fullscreen = true,
+	render_unfocused = true,
 })
 hl.window_rule({ match = { class = gamingApps }, workspace = gamingWorkspace })
 hl.window_rule({ match = { class = "^(steam)$", title = "^(Friends List)$" }, float = true })
@@ -31,6 +32,7 @@ hl.window_rule({
 	float = true,
 	center = true,
 	workspace = gamingWorkspace,
+	render_unfocused = true,
 })
 hl.window_rule({
 	match = {
@@ -40,9 +42,10 @@ hl.window_rule({
 	},
 	content = "game",
 	decorate = false,
-	-- fullscreen_state = 2,
-	-- size = { "monitor_w", "monitor_h" },
+	fullscreen_state = 2,
+	size = { "monitor_w", "monitor_h" },
 	sync_fullscreen = true,
+	render_unfocused = true,
 })
 hl.window_rule({
 	match = {
@@ -54,6 +57,7 @@ hl.window_rule({
 	fullscreen = false,
 	fullscreen_state = 0,
 	workspace = gamingWorkspace,
+	render_unfocused = true,
 })
 
 -- Apps

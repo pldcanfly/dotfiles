@@ -33,4 +33,9 @@ hl.config({
 		fullscreen_on_one_column = false,
 		column_width = 0.717,
 	},
+	-- decoration = {
+	-- 	motion_blur = {
+	-- 		enabled = true,
+	-- 	},
+	-- },
 })
